@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geoagro</title>
+    <link href="../src/output.css" rel="stylesheet">
+    <link rel="stylesheet" href="ii.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
+    
+</head>
+<body class=" bg-black">
+<nav class="border-gray-200 bg-gray-50 dark:bg-black dark:border-gray-700  ">
+    <div class="max-w-screen-xl flex flex-wrap items-center justify-between">
+      <!-- <div class="w-40 h-16 p-0 m-0" ><span class="w-40 h-10 py-3"><img src="brand2.jpg"></span></div> -->
+      <div class="w-55 h-17 flex items-center justify-center p-0 m-0">
+        <img src="brand2.jpg" class="h-17 object-contain" alt="Logo">
+      </div>
+      <button data-collapse-toggle="navbar-hamburger" type="button"
+        class="inline-flex items-center justify-center p-2 w-10 h-10 text-sm text-gray-500 rounded-lg hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-600"
+        aria-controls="navbar-hamburger" aria-expanded="false">
+        <span class="sr-only">Open main menu</span>
+        <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
+          <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M1 1h15M1 7h15M1 13h15" />
+        </svg>
+      </button>
+      <div class="hidden w-full" id="navbar-hamburger">
+          <ul class="flex flex-col font-medium mt-4 rounded-lg   dark:border-gray-700">
+            <li>
+              <a href="#" class="block py-2 px-6 text-white  rounded-sm font-bold " style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;"
+                aria-current="page">HOME</a>
+            </li>
+            <li>
+              <div><a href="#"
+                class="block  py-2 px-6 text-gray-900 rounded-sm dark:text-gray-400  dark:hover:text-white font-bold " style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">SOLUTIONS</a>
+                  <!-- <div class="absolute hidden group-hover:block bg-black border border-gray-700 mt-2 w-48 z-50">
+                            <a href="#" class="block px-4 py-2 hover:bg-gray-800">Wildfire Prediction</a>
+                            <a href="#" class="block px-4 py-2 hover:bg-gray-800">Risk Heatmaps</a>
+                            <a href="#" class="block px-4 py-2 hover:bg-gray-800">Satellite Tracking</a>
+                          </div> -->
+                </div>
+            </li>
+            <li>
+              <a href="#"
+                class="block py-2 px-6 text-gray-900 rounded-sm  dark:text-gray-400 md:dark:hover:text-white  dark:hover:text-white font-bold" style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">PLATFORM</a>
+            </li>
+            <li>
+              <a href="#"
+                class="block py-2 px-6 text-gray-900 rounded-sm  dark:text-gray-400 md:dark:hover:text-white  dark:hover:text-white font-bold " style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">USE CASES</a>
+            </li>
+            <li>
+              <a href="#"
+                class="block py-2 px-6 text-gray-900 rounded-sm  dark:text-gray-400 md:dark:hover:text-white  dark:hover:text-white font-bold " style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">PROJECTS</a>
+            </li>
+            <li>
+              <a href="#"
+                class="block py-2 px-6 text-gray-900 rounded-sm  dark:text-gray-400 md:dark:hover:text-white  dark:hover:text-white font-bold " style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">RESOURCES</a>
+            </li>
+            <li>
+              <a href="#"
+                class="block py-2 px-6 text-gray-900 rounded-sm  dark:text-gray-400 md:dark:hover:text-white  dark:hover:text-white font-bold " style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">ABOUT</a>
+            </li>
+            <li>
+              <a href="#"
+                class="block py-4  px-6 text-gray-900 rounded-sm  dark:text-gray-400  dark:hover:text-white font-bold " style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">CONTACT</a>
+            </li>
+          </ul>
+      </div>
+    </div>
+</nav>
+
+
+<!-- navbar comingo ---------------------------------------------------------------------------------------------- -->
+ <!-- navbar comingo ---------------------------------------------------------------------------------------------- -->
+  <!-- navbar comingo ---------------------------------------------------------------------------------------------- -->
+  <!-- navbar comingo ---------------------------------------------------------------------------------------------- -->
+  <!-- navbar comingo ---------------------------------------------------------------------------------------------- -->
+    <div class="hero w-screen h-screen max-w-400 border-4 border-black">
+        <video id="earthVideo" class="absolute inset-0 object-cover w-full h-full -z-10" autoplay loop muted>
+            <source src="4K Planet Earth Spinning in Space _ Free HD Videos - No Copyright.mp4" type="video/mp4">
+        </video>
+        <div class="flex my-5 mx-10 h-full flex-col py-45">
+            <div class="text-white text-8xl font-bold z-10">
+                <h3 style="font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif"> WE SEE THE FIRE</h3>
+                <h3 style="font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif"> BEFORE IT STARTS
+                </h3>
+            </div>
+            <div class=" text-white z-10 text-xl my-4 md:w-170 font-light" style="font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif"><p>GeoAgro was founded on the belief that a future where humanity uses advanced intelligence to protect Earth is not only
+            possible — it’s essential.</p></div>
+            <div class="button z-10 text-amber-50 bg-none border-2  w-34 h-20 p-2 text-center rounded-sm font-mono my-4 border-gray-600 hover:bg-white hover:border-blue-600 hover:text-black "><a href="explore.html" target="_parent"><button>Explore</button></a></div>
+    </div>
+
+<!-- Geoagro was founded on the belief that a future where we can foresee nature’s most destructive forces is fundamentally
+more secure than one where we cannot. -->
+    </div>
+
+    <div class="page2 w-screen h-screen flex flex-row-reverse border-4 border-black bg-cover bg-no-repeat" style="background-image: url('/tailwindcss/ChatGPT Image Jul 30, 2025, 03_03_05 AM.png');">
+      <div class="flex text-gray-300 h-78 w-xl flex-col bord  my-10 py-14 px-4 mx-10">
+        <h1 class="text-5xl font-bold font-stretch-0%">REVOLUTIONIZING PLANETRY RISK INTELLIGENCE</h1>
+        <p class="my-5 font-stretch-45% " style="font-size: 20px;">GeoAgro’s geospatial-AI platform harnesses the power of satellites, machine learning, and earth observation systems to
+        detect, predict, and mitigate natural disasters — starting with wildfires.
+        
+        </p>
+        <div
+          class="button mt-6  w-34  p-0 h-20 inline-block px-3 py-2 border border-white rounded hover:bg-white hover:text-black text-sm ">
+          <a href="#" target="_parent"><button>📘LEARN MORE</button></a></div>
+    </div>
+    </div>
+
+
+    <div class="page2 w-screen h-screen border-4 border-black bg-cover bg-no-repeat" style="background-image: url('/tailwindcss/ChatGPT Image Jul 30, 2025, 03_02_59 AM.png');">
+      <div class="flex text-gray-300 h-78 w-xl flex-col bord  my-10 py-14 px-4 mx-10">
+        <h1 class="text-5xl font-bold font-stretch-0%">WORLD’S FIRST WILDFIRE EARLY WARNING SYSTEM</h1>
+        <p class="my-5 font-stretch-45% " style="font-size: 20px;">With live satellite feeds and predictive AI, GeoAgro is building the world’s most advanced wildfire detection network,
+        delivering insights to governments, responders, and communities in real time.
+    
+        </p>
+        <div
+          class="button mt-6  w-34  p-0 h-20 inline-block px-3 py-2 border border-white rounded hover:bg-white hover:text-black text-sm">
+          <a href="#" target="_parent"><button>DEMO THE PLATFORM</button></a>
+        </div>
+      </div>
+    </div>
+
+
+      <div class="page2 w-screen h-screen border-4 flex flex-row-reverse border-black bg-cover bg-no-repeat text-shadow-black shadow-4xl" style="background-image: url('/tailwindcss/ChatGPT Image Jul 30, 2025, 03_15_18 AM.png');">
+        <div class="flex text-gray-300 h-78 w-xl flex-col bord  my-10 py-14 px-4 mx-10">
+          <h1 class="text-5xl font-bold font-stretch-0%">AUTOMATED ENVIRONMENTAL RESPONSE</h1>
+          <p class="my-5 font-stretch-45% " style="font-size: 20px;">GeoAgro is deploying tools that monitor planetary health and deliver actionable intelligence. We’re building a system
+          where early warnings aren't luck — they’re built-in.
+      
+          </p>
+          <div
+            class="button mt-6  w-34  p-0 h-20 inline-block px-3 py-2 border border-white rounded hover:bg-white hover:text-black text-sm">
+            <a href="#" target="_parent"><button>JOIN THE MISSION</button></a>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="page2 w-screen h-screen border-4  border-black  bg-cover bg-no-repeat" style="background-image: url('/tailwindcss/ChatGPT Image Jul 30, 2025, 03_11_11 AM.png');">
+        <div class="flex text-gray-300 h-78 w-xl flex-col bord  my-10 py-14 px-4 mx-10">
+          <h1 class="text-5xl font-bold font-stretch-0%">CONNECTIVITY THROUGH INTELLIGENCE</h1>
+          <p class="my-5 font-stretch-45% " style="font-size: 20px;">Our Alert Grid API and cloud platform provide cities and responders with up-to-date hazard probabilities — sent via web,
+          app, or SMS. Be informed. Be ready
+      
+          </p>
+          <div
+            class="button mt-6  w-34  p-0 h-20 inline-block px-3 py-2 border border-white rounded hover:bg-white hover:text-black text-sm">
+            <a href="#" target="_parent"><button>INTEGRATE NOW</button></a>
+          </div>
+        </div>
+      </div>
+
+    <!-- <div class=" w-screen h-screen bg">
+        <video class="absolute  object-cover w-full h-full" autoplay loop muted>
+            <source src="Drone footage shows a massive forest fire ravaging the Lake Maggiore area._True Herald (1).mp4" type="video/mp4">
+        </video>
+        
+<div class=" absolute flex w-screen h-screen justify-between items-center z-10 m-0 p-0">
+<div class="flex w-54 bg-none p-7 m-5 rounded-2xl border-2 text-white">
+    <p>In the first half of 2025, over 100 million hectares of land, including forests, have burned globally.
+    </p>
+</div>
+<div class="bb  flex w-54  bg-none p-7 m-5 rounded-2xl border-2  text-white"><p>wildfires can kill millions or even billions of animals in a single event.</p></div>
+<div class="bb  flex w-54  bg-none p-7 m-5 rounded-2xl border-2 text-white"><p>Globally, an estimated 180,000 people die each year due to burns, according to the World Health Organization.</p></div>
+<div class="bb  flex w-54 bg-none p-7 m-5 rounded-2xl border-2 text-white"><p>more than 1.5 million people die annually from illnesses caused by pollution from wild/bush fires,</p></div> 
+</div>
+</div>
+<div class=" w-scree h-screen max-h-400 max-w-400 "> -->
+    <!-- <div><h2>OUR VISION</h2></div>
+    <section class="bg-white py-16 px-6 md:px-12">
+  <div class="max-w-4xl mx-auto text-center">
+    <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-6">Our Vision</h2>
+    <p class="text-lg md:text-xl text-gray-600 leading-relaxed">
+      We envision a world where wildfires are no longer unpredictable threats, 
+      but preventable disasters. Our mission is to harness the power of artificial intelligence, 
+      satellite data, and climate science to forecast forest fires before they ignite.
+    </p>
+    <p class="mt-6 text-lg md:text-xl text-gray-600 leading-relaxed">
+      By providing early warnings and actionable insights, we aim to protect forests, 
+      preserve biodiversity, and empower communities and governments to take proactive steps 
+      toward a safer, more sustainable future.
+    </p>
+    <p class="mt-6 text-lg md:text-xl text-gray-600 leading-relaxed">
+      Because every tree saved, every life protected, and every fire prevented 
+      brings us one step closer to a healthier planet.
+    </p>
+  </div>
+</section> -->
+
+<!-- </div> -->
+
+<!-- FOOTER -->
+<footer class="bg-gray-900 text-center py-8 text-sm text-white">
+  <p class="mb-4">
+    <a href="#" class="mx-2 hover:underline">Careers</a> |
+    <a href="#" class="mx-2 hover:underline">Press</a> |
+    <a href="#" class="mx-2 hover:underline">API Access</a> |
+    <a href="#" class="mx-2 hover:underline">Privacy Policy</a> |
+    <a href="#" class="mx-2 hover:underline">Partners</a>
+  </p>
+  <p class="text-gray-400">© 2025 GeoAgro – Geospatial Environmental Observation for Automated Global Risk Optimization
+  </p>
+</footer>
+<!-- <div class="footer h-20 w-100%" style="font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">
+    <div class="flex justify-around p- m-0 h-full">
+        <p class="text-white text-lg font-bold">© 2025 Geoagro.</p>
+        <p class="text-white text-lg font-medium">Privacy Policy</p>
+        <p class="text-white text-lg font-medium">Terms of Service</p>
+        <p class="text-white text-lg font-medium">Contact Us</p>
+        
+    </div>
+</div> -->
+
+<script>
+  const earthVideo = document.getElementById('earthVideo');
+  earthVideo.playbackRate = 0.3; // Set the playback speed to half (0.5)
+
+  // You can change this value to control the speed:
+  // 1.0 is normal speed.
+  // 0.5 is half speed (slower).
+  // 2.0 is double speed (faster).
+  // Values can be decimals like 0.75 or 1.5.
+</script>
+<script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChaiCode</title>
+    <link rel="icon" type="image/x-icon" href="cart.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+        
+
+
+        <style>
+            .main{
+                display:flex; 
+                margin-bottom:40px;
+                padding: 20px;
+                justify-content: space-around;
+                
+                
+            }
+            .img1{
+                height:100px ;
+                margin-left: 9px;
+            }
+            .card{
+                width: 200px;
+                background-color: rgb(114, 131, 131);
+                display: flex;
+                flex-direction: column;
+
+            }
+            .button{
+                margin-left: 30px;
+                border-radius: 5px;
+            }
+            .carousel-inner{
+                height: 300px;
+                margin: 10px 8px 10px 8px;
+    }
+    .carousel-inner > .carousel-item > img {
+        width:100%;
+        height: 300px;
+    }
+    .footer{
+        color: #f8f8f8;
+        height: 200px;
+    }
+.header{
+    
+}
+
+    @media (min-width: 306px) and (max-width:766px) { 
+        .carousel-inner{
+            height: 150px;
+            margin: 3px 2px 3px 2px;
+        }
+        .carousel-inner > .carousel-item > img {
+            width:100%;
+            height: 150px;
+        }
+        .main{
+            flex-direction: column;
+        }
+        .card{
+            width: 140px;
+            background-color: rgb(12, 17, 174);
+            display: flex;
+            flex-direction: column;
+            font-size: 10px;
+
+        }
+        .img1{
+            height:60px ;
+            margin-left: 9px;
+        }
+        .button{
+            height: 20px;
+            
+        }
+        .footer{
+            color: #f8f8f8;
+            height: 100px;
+        }
+
+    }
+
+    /* Medium devices (tablets, 768px and up)*/
+    @media (min-width: 768px) and(max-width:992px) { 
+        .carousel-inner{
+            height: 250px;
+            margin: 6px 4px 6px 4px;
+        }
+        .carousel-inner > .carousel-item > img {
+            width:100%;
+            height: 250px;
+        }
+        .main{
+            flex-direction: row-reverse;
+        }
+        .footer{
+            color: #f8f8f8;
+            height: 120px;
+        }
+    }
+    
+    
+        </style>
+</head>
+<body>
+    
+    <div class="contaier">
+        <div class="content">
+            <div class="header" style="grid-area: header;">
+
+                <nav class="navbar navbar-expand-lg bg-body-tertiary">
+                    <div class="container-fluid">
+                        <a class="navbar-brand" href="#">ChaiCode</a>
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+                            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                                <li class="nav-item">
+                                    <a class="nav-link active" aria-current="page" href="#">Home</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#">About Us</a>
+                                </li>
+                                <li class="nav-item dropdown">
+                                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                        aria-expanded="false">
+                                        More 
+                                    </a>
+                                    <ul class="dropdown-menu">
+                                        <li><a class="dropdown-item" href="#">Contact Us</a></li>
+                                        <li><a class="dropdown-item" href="#">Future</a></li>
+                                        <li>
+                                            <hr class="dropdown-divider">
+                                        </li>
+                                        <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                    </ul>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link disabled" aria-disabled="true">Documnentation</a>
+                                </li>
+                            </ul>
+                            <form class="d-flex" role="search">
+                                <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                                <button class="btn btn-outline-success" type="submit">Search</button>
+                            </form>
+                        </div>
+                    </div>            </nav>
+
+            </div>
+<div class="cc">
+    <div id="carouselExampleIndicators" class="carousel slide">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img  src="https://images.pexels.com/photos/18681383/pexels-photo-18681383.jpeg" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="https://images.pexels.com/photos/13847652/pexels-photo-13847652.jpeg" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="https://images.pexels.com/photos/2756842/pexels-photo-2756842.jpeg" class="d-block w-100" alt="...">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+
+
+
+ 
+
+</div>
+
+            <div class="main" style="grid-area:main;">
+                <div class="card" id="1">
+                <div><img class="img1"src="https://i.ytimg.com/vi/6biMWgD6_JY/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCzm52c9j-5aeN8qGi7rDfc_MnuuA" alt="..">
+                <a href="https://youtu.be/6biMWgD6_JY?si=GDgsjm6FkdMsMVai" target="_blank"><button type="submit" class="button">Watch Now</button></a>
+            </div></div>
+            <div class="card" id="2">
+                <div><img class="img1"src="https://i.ytimg.com/vi/XrwsMN2IWnE/hqdefault.jpg?sqp=-oaymwEnCOADEI4CSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLA2K1obdm4LOBLSh6W9cMtoByZS-Q" alt="..">
+                    <a href="https://youtu.be/XrwsMN2IWnE?si=mbc38dq83hNFuA3L" target="_blank"><button class="button" type="submit">Watch Now</button></a>
+            </div></div>
+            <div class="card" id="3"  >
+                <div><img class="img1"src="https://i.ytimg.com/vi/EH3vGeqeIAo/hqdefault.jpg?sqp=-oaymwEnCPYBEIoBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLB1ECjntkyy9Frltag23J6h7cjnWw" alt=".."><br>
+                    <a href="https://youtu.be/EH3vGeqeIAo?list=PLu71SKxNbfoBGh_8p_NS-ZAh6v7HhYqHW" target="_blank"><button class="button" type="submit">Watch Now</button></a>
+
+
+            </div></div>
+            </div>
+            <div class="footer" style="grid-area: footer;
+            background-color:rgb(13, 13, 82);">
+                <p>&copy;ChaiCode</p>
+                <p>Designed and built with all the love in the world by the Bootstrap team with the help of our contributors.</p>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</body>
+</html>

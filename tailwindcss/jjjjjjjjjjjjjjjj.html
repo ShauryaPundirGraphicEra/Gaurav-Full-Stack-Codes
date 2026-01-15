@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive 3D Laptop</title>
+
+    <!-- Model Viewer Web Component Script -->
+    <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+
+    <!-- Embedded CSS for Styling and Responsiveness -->
+    <style>
+        html,
+        body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            /* Prevent scrolling if model is larger than viewport */
+            font-family: sans-serif;
+            /* Just for general text styling if any */
+        }
+
+        .model-container {
+            width: 100vw;
+            /* Take full viewport width */
+            height: 100vh;
+            /* Take full viewport height */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #000;
+            /* Example background matching your image */
+        }
+
+        model-viewer {
+            width: 100%;
+            height: 100%;
+            /* Optional: Max-width and max-height can be used to constrain the model's size if needed */
+            /* max-width: 800px; */
+            /* max-height: 600px; */
+        }
+
+        /* Optional: Add media queries for specific breakpoints if fine-tuning is needed */
+        @media (max-width: 768px) {
+            /* Adjustments for smaller screens if necessary */
+        }
+    </style>
+</head>
+
+<body>
+    <div class="model-container">
+        <model-viewer src="C:\Users\ACER\OneDrive\Desktop\full stack-gaurav\tailwindcss\uploads_files_2980334_Dell_Laptop_OBJ.rar"
+            alt="3D Laptop Model"
+            ar
+            ar-modes="webxr scene-viewer quick-look"
+            camera-controls
+            touch-action="pan-y"
+            poster="path/to/laptop-thumbnail.jpg"
+            <!-- Optional: add a placeholder image that appears while the 3D model loads -->
+            shadow-intensity="1"
+            environment-image="neutral"
+            exposure="1"
+            /* animation-name="YourAnimationName" /* Optional: if your GLB has animations */
+            /* auto-rotate /* Optional: makes the model rotate automatically */
+            ></model-viewer>
+    </div>
+
+    <!-- Optional: Embedded JavaScript for advanced interactions -->
+    <script>
+        const modelViewer = document.querySelector('model-viewer');
+
+        // Example: Add an event listener to respond when the model is loaded
+        modelViewer.addEventListener('load', () => {
+            console.log('3D Laptop model loaded successfully!');
+        });
+
+        // Example: Programmatically change the model source after 5 seconds (uncomment to test)
+        /*
+        setTimeout(() => {
+            modelViewer.src = 'path/to/another/laptop-model.glb'; // Change to another model path
+            modelViewer.alt = 'Another 3D Laptop Model';
+            console.log('Model source changed programmatically.');
+        }, 5000);
+        */
+    </script>
+</body>
+
+</html>

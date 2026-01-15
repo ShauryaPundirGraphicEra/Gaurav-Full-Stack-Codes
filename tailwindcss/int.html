@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="../src/output.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+    
+    
+    <div class="relative w-full max-w-5xl mx-auto overflow-hidden rounded-lg shadow-xl">
+        <!-- Desktop image -->
+        <img src="image.png" alt="Desktop" class="w-full h-auto block" />
+    
+        <!-- Inner Screen where interactive content goes -->
+        <div class="absolute inset-0 z-10 p-4" id="innerScreen">
+            <!-- Adjust top, left, width, height for your specific desktop image -->
+            <!-- Example: top-[5%] left-[10%] w-[80%] h-[70%] -->
+            <!-- For precise positioning, you might need custom values -->
+            <div
+                class="absolute top-[8%] left-[12%] w-[76%] h-[75%] bg-gray-900 bg-opacity-75 rounded-md flex flex-wrap gap-4 p-4">
+                <!-- Skill Category Icons/Applications -->
+                <div class="skill-app flex flex-col items-center justify-center p-4 bg-blue-500 text-white rounded-lg shadow-md cursor-pointer hover:bg-blue-600 transition-colors duration-300 transform hover:scale-105"
+                    data-skill-category="web-development">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 mb-2" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                    </svg>
+                    <span class="text-sm font-semibold">Web Dev</span>
+                </div>
+    
+                <div class="skill-app flex flex-col items-center justify-center p-4 bg-green-500 text-white rounded-lg shadow-md cursor-pointer hover:bg-green-600 transition-colors duration-300 transform hover:scale-105"
+                    data-skill-category="graphic-design">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 mb-2" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                    <span class="text-sm font-semibold">Graphic Design</span>
+                </div>
+    
+                <!-- Add more skill categories here -->
+            </div>
+        </div>
+    
+        <!-- Skill Details (Pop-Out Windows) -->
+        <div
+            class="skill-details web-development-details fixed inset-0 flex items-center justify-center bg-black bg-opacity-50 z-50 transform scale-75 opacity-0 transition-all duration-500 ease-out hidden">
+            <div class="bg-white p-8 rounded-lg shadow-xl max-w-md w-full relative">
+                <h3 class="text-2xl font-bold mb-4 text-gray-800">Web Development Skills</h3>
+                <ul class="list-disc pl-5 text-gray-700">
+                    <li class="mb-2">HTML5, CSS3, JavaScript (ES6+)</li>
+                    <li class="mb-2">Frontend Frameworks: React, Vue.js</li>
+                    <li class="mb-2">Backend: Node.js, Express, Python (Django/Flask)</li>
+                    <li>Database: MongoDB, PostgreSQL, MySQL</li>
+                </ul>
+                <button class="close-details absolute top-4 right-4 text-gray-500 hover:text-gray-700 focus:outline-none">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    
+        <div
+            class="skill-details graphic-design-details fixed inset-0 flex items-center justify-center bg-black bg-opacity-50 z-50 transform scale-75 opacity-0 transition-all duration-500 ease-out hidden">
+            <div class="bg-white p-8 rounded-lg shadow-xl max-w-md w-full relative">
+                <h3 class="text-2xl font-bold mb-4 text-gray-800">Graphic Design Skills</h3>
+                <ul class="list-disc pl-5 text-gray-700">
+                    <li class="mb-2">Adobe Creative Suite: Photoshop, Illustrator, InDesign</li>
+                    <li class="mb-2">UI/UX Design Principles</li>
+                    <li class="mb-2">Branding & Logo Design</li>
+                    <li>Print Design & Digital Illustration</li>
+                </ul>
+                <button class="close-details absolute top-4 right-4 text-gray-500 hover:text-gray-700 focus:outline-none">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+
+<script src="hhh.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+</body>
+</html>

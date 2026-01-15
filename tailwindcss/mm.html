@@ -1,0 +1,99 @@
+
+    <!DOCTYPE html>
+    <html lang="en">
+    
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>GeoAgro</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+    </head>
+    
+    <body class="bg-black text-white font-sans">
+    
+        <!-- NAVBAR -->
+        <nav class="bg-black border-b border-gray-800">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex justify-between items-center h-16">
+    
+                    <!-- Logo -->
+                    <div class="flex-shrink-0">
+                        <img class="h-10 w-auto" src="brand.png" alt="GeoAgro Logo" />
+                    </div>
+    
+                    <!-- Desktop Menu -->
+                    <div class="hidden md:flex space-x-8 text-sm uppercase tracking-widest">
+                        <div class="relative group">
+                            <button class="hover:text-white text-gray-300">Solutions</button>
+                            <div class="absolute hidden group-hover:block bg-black border border-gray-700 mt-2 w-48 z-50">
+                                <a href="#" class="block px-4 py-2 hover:bg-gray-800">Wildfire Prediction</a>
+                                <a href="#" class="block px-4 py-2 hover:bg-gray-800">Risk Heatmaps</a>
+                                <a href="#" class="block px-4 py-2 hover:bg-gray-800">Satellite Tracking</a>
+                            </div>
+                        </div>
+                        <div class="relative group">
+                            <button class="hover:text-white text-gray-300">Platform</button>
+                            <div class="absolute hidden group-hover:block bg-black border border-gray-700 mt-2 w-48 z-50">
+                                <a href="#" class="block px-4 py-2 hover:bg-gray-800">Dashboard</a>
+                                <a href="#" class="block px-4 py-2 hover:bg-gray-800">AI Models</a>
+                                <a href="#" class="block px-4 py-2 hover:bg-gray-800">API Access</a>
+                            </div>
+                        </div>
+                        <a href="#" class="hover:text-white text-gray-300">Use Cases</a>
+                        <a href="#" class="hover:text-white text-gray-300">Projects</a>
+                        <div class="relative group">
+                            <button class="hover:text-white text-gray-300">Resources</button>
+                            <div class="absolute hidden group-hover:block bg-black border border-gray-700 mt-2 w-48 z-50">
+                                <a href="#" class="block px-4 py-2 hover:bg-gray-800">Blog</a>
+                                <a href="#" class="block px-4 py-2 hover:bg-gray-800">Case Studies</a>
+                                <a href="#" class="block px-4 py-2 hover:bg-gray-800">Docs</a>
+                            </div>
+                        </div>
+                        <a href="#" class="hover:text-white text-gray-300">About</a>
+                        <a href="#" class="hover:text-white text-gray-300">Contact</a>
+                    </div>
+    
+                    <!-- Login Button -->
+                    <div class="hidden md:flex">
+                        <a href="#" class="ml-6 px-4 py-1.5 bg-white text-black rounded hover:bg-gray-300 text-sm">Login</a>
+                    </div>
+    
+                    <!-- Mobile Menu Button -->
+                    <div class="md:hidden flex items-center">
+                        <button id="mobile-menu-button"
+                            class="text-gray-300 hover:text-white focus:outline-none focus:text-white">
+                            <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M4 6h16M4 12h16M4 18h16" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+    
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="md:hidden hidden px-4 pt-4 pb-6 space-y-2 bg-black text-gray-300">
+                <a href="#" class="block hover:text-white">Solutions</a>
+                <a href="#" class="block hover:text-white">Platform</a>
+                <a href="#" class="block hover:text-white">Use Cases</a>
+                <a href="#" class="block hover:text-white">Projects</a>
+                <a href="#" class="block hover:text-white">Resources</a>
+                <a href="#" class="block hover:text-white">About</a>
+                <a href="#" class="block hover:text-white">Contact</a>
+                <a href="#" class="block text-white font-bold mt-2">Login</a>
+            </div>
+        </nav>
+    
+        <script>
+            const btn = document.getElementById('mobile-menu-button');
+            const menu = document.getElementById('mobile-menu');
+            btn.addEventListener('click', () => {
+                menu.classList.toggle('hidden');
+            });
+        </script>
+    
+    </body>
+    
+    </html>
+
+
